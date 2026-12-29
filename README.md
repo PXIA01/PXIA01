@@ -1,6 +1,6 @@
 # Arante Deulem
 
-### Criação de Sites, Automação Inteligente e SEO | Analista de Dados em Desenvolvimento | IA, Power BI e Dashboards | Fundador da PX EIS | Manaus
+### Criação de Sites, Automação Inteligente e SEO | Analista de Dados em Desenvolvimento | IA, Power BI e Dashboards | Fundador Arante Software | Manaus
 
 ## About Me
 
